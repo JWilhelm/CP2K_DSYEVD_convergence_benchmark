@@ -23,7 +23,6 @@
  **    ****   ******    PROGRAM STARTED BY                              <user>
  ***** **    ** ** **   PROGRAM PROCESS ID                               1455549
   **** **  *******  **  PROGRAM STARTED IN <path>
-                                           /runtime_master/2x8/ZnTe
 
  CP2K| version string:                 CP2K version 2026.2 (Development Version)
  CP2K| source code revision number:                                    865665f80
@@ -1462,4 +1461,3 @@
  **    ****   ******    PROGRAM RAN BY                                  <user>
  ***** **    ** ** **   PROGRAM PROCESS ID                               1455549
   **** **  *******  **  PROGRAM STOPPED IN <path>
-                                           /runtime_master/2x8/ZnTe
